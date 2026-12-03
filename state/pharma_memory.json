@@ -51,7 +51,10 @@
     "NCT02974920",
     "NCT07644247",
     "NCT05262322",
-    "NCT04291287"
+    "NCT04291287",
+    "NCT00069069",
+    "NCT00722319",
+    "NCT03463317"
   ],
   "triage_history": [
     {
@@ -213,8 +216,16 @@
       "risk_score": 74.0,
       "new_trials_seen": 2,
       "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** Warfarin (anticoagulant) combined with Aspirin (antiplatelet) creates a synergistic risk of life-threatening gastrointestinal or intrac"
+    },
+    {
+      "timestamp_utc": "2026-12-03T03:25:30.402158+00:00",
+      "regimen": "Warfarin, Aspirin, Atorvastatin",
+      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
+      "risk_score": 74.0,
+      "new_trials_seen": 3,
+      "summary": "**MedMesh Safety Briefing**\n\n*   **Interaction Signal:** The combination of Warfarin and Aspirin creates a synergistic risk of major bleeding (GI or intracranial) due to dual-pathway interference with"
     }
   ],
-  "total_screenings": 20,
-  "last_screening_utc": "2026-12-01T22:13:12.668049+00:00"
+  "total_screenings": 21,
+  "last_screening_utc": "2026-12-03T03:25:30.402158+00:00"
 }
