@@ -245,8 +245,16 @@
       "risk_score": 74.0,
       "new_trials_seen": 1,
       "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** Warfarin and aspirin exhibit a synergistic risk for major gastrointestinal or intracranial hemorrhage due to dual antiplatelet and anti"
+    },
+    {
+      "timestamp_utc": "2026-12-06T12:52:33.138190+00:00",
+      "regimen": "Warfarin, Aspirin, Atorvastatin",
+      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
+      "risk_score": 74.0,
+      "new_trials_seen": 0,
+      "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** The combination of Warfarin (anticoagulant) and Aspirin (antiplatelet) creates a high-risk synergy, significantly elevating the potenti"
     }
   ],
-  "total_screenings": 23,
-  "last_screening_utc": "2026-12-05T12:54:35.705277+00:00"
+  "total_screenings": 24,
+  "last_screening_utc": "2026-12-06T12:52:33.138190+00:00"
 }
