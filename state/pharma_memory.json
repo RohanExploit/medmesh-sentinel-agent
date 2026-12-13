@@ -79,14 +79,6 @@
   ],
   "triage_history": [
     {
-      "timestamp_utc": "2026-11-15T16:45:36.857202+00:00",
-      "regimen": "Warfarin, Aspirin, Atorvastatin",
-      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
-      "risk_score": 74.0,
-      "new_trials_seen": 5,
-      "summary": "### MedMesh Pharmacovigilance Triage (HIGH PRIORITY PHARMACIST REVIEW \u00b7 74.0/100)\n- **Regimen Screened**: Warfarin, Aspirin, Atorvastatin (OpenFDA FAERS + Labels + PubChem).\n- **Primary Interaction Si"
-    },
-    {
       "timestamp_utc": "2026-11-15T16:47:00.574065+00:00",
       "regimen": "Warfarin, Aspirin, Atorvastatin",
       "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
@@ -317,8 +309,16 @@
       "risk_score": 74.0,
       "new_trials_seen": 0,
       "summary": "**Clinical Safety Summary**\n\n*   **Interaction Signal:** Warfarin (anticoagulant) combined with Aspirin (antiplatelet) creates a synergistic risk for major gastrointestinal or intracranial hemorrhage "
+    },
+    {
+      "timestamp_utc": "2026-12-13T18:49:06.206460+00:00",
+      "regimen": "Warfarin, Aspirin, Atorvastatin",
+      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
+      "risk_score": 74.0,
+      "new_trials_seen": 0,
+      "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** The combination of Warfarin and Aspirin creates a high-risk synergistic effect, significantly increasing the probability of major gastr"
     }
   ],
-  "total_screenings": 30,
-  "last_screening_utc": "2026-12-12T19:16:04.174752+00:00"
+  "total_screenings": 31,
+  "last_screening_utc": "2026-12-13T18:49:06.206460+00:00"
 }
