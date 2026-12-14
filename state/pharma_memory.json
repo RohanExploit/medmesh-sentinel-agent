@@ -75,17 +75,12 @@
     "NCT00235248",
     "NCT04645550",
     "NCT07474935",
-    "NCT01927445"
+    "NCT01927445",
+    "NCT00000469",
+    "NCT07343102",
+    "NCT01801007"
   ],
   "triage_history": [
-    {
-      "timestamp_utc": "2026-11-15T16:47:00.574065+00:00",
-      "regimen": "Warfarin, Aspirin, Atorvastatin",
-      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
-      "risk_score": 74.0,
-      "new_trials_seen": 0,
-      "summary": "### MedMesh Pharmacovigilance Triage (HIGH PRIORITY PHARMACIST REVIEW \u00b7 74.0/100)\n- **Regimen Screened**: Warfarin, Aspirin, Atorvastatin (OpenFDA FAERS + Labels + PubChem).\n- **Primary Interaction Si"
-    },
     {
       "timestamp_utc": "2026-11-15T16:53:43.692009+00:00",
       "regimen": "Warfarin, Aspirin, Atorvastatin",
@@ -317,8 +312,16 @@
       "risk_score": 74.0,
       "new_trials_seen": 0,
       "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** The combination of Warfarin and Aspirin creates a high-risk synergistic effect, significantly increasing the probability of major gastr"
+    },
+    {
+      "timestamp_utc": "2026-12-14T20:23:37.159868+00:00",
+      "regimen": "Warfarin, Aspirin, Atorvastatin",
+      "triage_level": "HIGH PRIORITY PHARMACIST REVIEW",
+      "risk_score": 74.0,
+      "new_trials_seen": 3,
+      "summary": "**MedMesh Clinical Safety Summary**\n\n*   **Interaction Signal:** Warfarin and aspirin exhibit a synergistic risk for major hemorrhage; the combination significantly impairs primary and secondary hemos"
     }
   ],
-  "total_screenings": 31,
-  "last_screening_utc": "2026-12-13T18:49:06.206460+00:00"
+  "total_screenings": 32,
+  "last_screening_utc": "2026-12-14T20:23:37.159868+00:00"
 }
